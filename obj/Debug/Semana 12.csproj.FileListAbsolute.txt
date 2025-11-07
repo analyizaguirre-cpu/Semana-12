@@ -1,0 +1,8 @@
+C:\Users\Usuario\Desktop\Semana 12\Practica semana 12\bin\Debug\Practica semana 12.exe.config
+C:\Users\Usuario\Desktop\Semana 12\Practica semana 12\bin\Debug\Practica semana 12.exe
+C:\Users\Usuario\Desktop\Semana 12\Practica semana 12\bin\Debug\Practica semana 12.pdb
+C:\Users\Usuario\Desktop\Semana 12\Practica semana 12\obj\Debug\Semana 12.csproj.AssemblyReference.cache
+C:\Users\Usuario\Desktop\Semana 12\Practica semana 12\obj\Debug\Semana 12.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Desktop\Semana 12\Practica semana 12\obj\Debug\Practica semana 12.exe
+C:\Users\Usuario\Desktop\Semana 12\Practica semana 12\obj\Debug\Practica semana 12.pdb
+C:\Users\Usuario\Desktop\Semana 12\Practica semana 12\obj\Debug\Practica semana 12.exe.config

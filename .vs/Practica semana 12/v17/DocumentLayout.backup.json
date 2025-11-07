@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Usuario\\Desktop\\Semana 12\\Practica semana 12\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1347BBEC-CABD-4A52-8927-985685A2E759}|Semana 12.csproj|c:\\users\\usuario\\desktop\\semana 12\\practica semana 12\\libreria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1347BBEC-CABD-4A52-8927-985685A2E759}|Semana 12.csproj|solutionrelative:libreria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Libreria.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\Semana 12\\Practica semana 12\\Libreria.cs",
+              "RelativeDocumentMoniker": "Libreria.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Desktop\\Semana 12\\Practica semana 12\\Libreria.cs",
+              "RelativeToolTip": "Libreria.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAwwFwAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T23:10:11.679Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
