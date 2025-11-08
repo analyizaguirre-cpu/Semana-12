@@ -21,7 +21,7 @@ namespace Practica_semana_12
 
         public void Registrar()
         {
-            Console.WriteLine("\n REGISTRAR LIBRO");
+            Console.WriteLine("\n-----------REGISTRAR LIBRO-----------");
             Console.Write("Ingrese el nombre del libro: ");
             string nombre = Console.ReadLine()?.Trim();
 
@@ -67,7 +67,7 @@ namespace Practica_semana_12
 
         public void Mostrar()
         {
-            Console.WriteLine("\n LISTA DE LIBROS");
+            Console.WriteLine("\n------------LISTA DE LIBROS----------");
             if (nombres.Length == 0)
             {
                 Console.WriteLine("No hay libros registrados.");
@@ -82,7 +82,7 @@ namespace Practica_semana_12
 
         public void Modificar()
         {
-            Console.WriteLine("\n MODIFICAR LIBRO");
+            Console.WriteLine("\n-------------MODIFICAR LIBRO----------");
             Console.Write("Ingrese el nombre del libro que desea modificar: ");
             string nombre = Console.ReadLine()?.Trim();
 
@@ -131,7 +131,7 @@ namespace Practica_semana_12
 
         public void Eliminar()
         {
-            Console.WriteLine("\n ELIMINAR LIBRO");
+            Console.WriteLine("\n-------------ELIMINAR LIBRO--------------");
             Console.Write("Ingrese el nombre del libro a eliminar: ");
             string nombre = Console.ReadLine()?.Trim();
 
@@ -165,7 +165,7 @@ namespace Practica_semana_12
 
             do
             {
-                Console.WriteLine("\n=== MENÚ LIBRERÍA ===");
+                Console.WriteLine("\n======== MENÚ LIBRERÍA =======");
                 Console.WriteLine("1. Registrar libro");
                 Console.WriteLine("2. Mostrar libros");
                 Console.WriteLine("3. Modificar libro");
